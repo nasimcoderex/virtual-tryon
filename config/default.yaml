@@ -1,0 +1,26 @@
+detection:
+  model: "yolov8m"
+  confidence: 0.5
+  iou: 0.45
+  device: "cuda"
+  classes: null
+
+cropping:
+  output_size: [720, 720]
+  aspect_ratio: "square"
+  padding: 0.1
+  smooth: true
+  fill_missing: true
+
+output:
+  codec: "libx265"
+  crf: 18
+  preset: "slow"
+  fps: null
+  include_audio: true
+
+processing:
+  batch_workers: 4
+  skip_existing: true
+  resume_on_error: true
+  log_level: "INFO"

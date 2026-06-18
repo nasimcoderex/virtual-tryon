@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# YOLO weights (auto-downloaded)
+*.pt
+*.onnx
+
+# Output dirs (keep structure, ignore content)
+videos/*
+!videos/.gitkeep
+cropped/*
+!cropped/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Temp
+*.tmp
+*.bak
